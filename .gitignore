@@ -33,3 +33,7 @@ htmlcov/
 .coverage.*
 coverage.xml
 *.cover
+.venv/
+frontend/node_modules/
+__pycache__/
+*.pyc
